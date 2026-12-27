@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://youtu.be/a0UaPkrp4fE"><img src="docs/demo.gif" alt="URL Shortener demo: create a short link, read its analytics, then edit links in bulk" width="840"></a>
+</p>
+
 # URL Shortener - Complete Documentation
 
 ## Table of Contents
